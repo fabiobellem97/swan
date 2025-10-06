@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Índice Interativo com QR Code</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 2rem;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    #indice {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    #indice a {
+      display: block;
+      margin: 0.5rem 0;
+      color: #0077cc;
+      text-decoration: none;
+    }
+    #indice a:hover {
+      text-decoration: underline;
+    }
+    .imagem {
+      background: #fff;
+      padding: 1rem;
+      border-radius: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 2rem;
+    }
+    .voltar {
+      display: inline-block;
+      margin-top: 1rem;
+      color: #0077cc;
+      text-decoration: none;
+    }
+    .voltar:hover {
+      text-decoration: underline;
+    }
+    .qr {
+      display: block;
+      margin: 1rem auto;
+      width: 120px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Índice Interativo</h1>
+
+  <div id="indice">
+    <h2>Índice</h2>
+    <a href="#material_necessario">Material Necessário</a>
+    <a href="#preparacao_monitor_edwards">Preparação Monitor Edwards</a>
+    <a href="#colocacao">Colocação</a>
+    <a href="#manutencao">Manutenção</a>
+    <a href="#valores_referencia">Valores Referência</a>
+    <p>QR Code para aceder a esta página:</p>
+    <!-- Substitua o link abaixo pelo URL real gerado pelo GitHub Pages -->
+    <img src="https://api.qrserver.com/v1/create-qr-code/?data=COLE_AQUI_O_LINK_DO_GITHUB_PAGES&size=120x120" alt="QR para índice" class="qr">
+  </div>
+
+  <div id="material_necessario" class="imagem">
+    <h3>Material Necessário</h3>
+    <img src="Imagens/Material.png" alt="Material Necessário" style="width:100%; border-radius:8px;">
+    <a href="#indice" class="voltar">⬆️ Voltar ao índice</a>
+  </div>
+
+  <div id="preparacao_monitor_edwards" class="imagem">
+    <h3>Preparação Monitor Edwards</h3>
+    <img src="Imagens/Preparacao.png" alt="Preparação Monitor Edwards" style="width:100%; border-radius:8px;">
+    <a href="#indice" class="voltar">⬆️ Voltar ao índice</a>
+  </div>
+
+  <div id="colocacao" class="imagem">
+    <h3>Colocação</h3>
+    <img src="Imagens/Colocacao.png" alt="Colocação" style="width:100%; border-radius:8px;">
+    <a href="#indice" class="voltar">⬆️ Voltar ao índice</a>
+  </div>
+
+  <div id="manutencao" class="imagem">
+    <h3>Manutenção</h3>
+    <img src="Imagens/Manutencao.png" alt="Manutenção" style="width:100%; border-radius:8px;">
+    <a href="#indice" class="voltar">⬆️ Voltar ao índice</a>
+  </div>
+
+  <div id="valores_referencia" class="imagem">
+    <h3>Valores Referência</h3>
+    <img src="Imagens/Valores.png" alt="Valores Referência" style="width:100%; border-radius:8px;">
+    <a href="#indice" class="voltar">⬆️ Voltar ao índice</a>
+  </div>
+</body>
+</html>
